@@ -4,6 +4,6 @@ Welkom bij mijn visitekaartje Pagina
 
 # Ontwerpen
 
-Dit waren mijn schetsen voor het idee van mijn visitekaartje.
+Dit waren mijn schetsen voor het idee van mijn visitekaart.
 
-![Schetsen Sprint 1](https://1drv.ms/u/s!AroETztvebbOjIB5JBhvKxuRgL1_yQ)
+![Schetsen visitekaartje!](//Schetsen Sprint1/Visitekaart/schetsvisitekaart1.jpg "Schetsvisitekaart1")
