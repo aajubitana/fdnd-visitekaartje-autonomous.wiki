@@ -6,4 +6,4 @@ Welkom bij mijn visitekaartje Pagina
 
 Dit waren mijn schetsen voor het idee van mijn visitekaart.
 
-![Schetsen visitekaartje!](//Schetsen Sprint1/Visitekaart/schetsvisitekaart1.jpg "Schetsvisitekaart1")
+![Schetsen Visitekaart1](https://github.com/aajubitana/fdnd-visitekaartje-autonomous/blob/master/Schetsen%20Sprint%201/Visitekaart/schetsvisitekaart1.jpg)
