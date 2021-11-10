@@ -8,3 +8,11 @@ En uiteindelijk mijn visitekaartje.
 ![visitekaartjewebsite](https://github.com/aajubitana/fdnd-visitekaartje-autonomous/blob/master/bijlage/visitekaartjearmando.png)
 
 de live versie : [Visitekaartje Armando](http://armando.student.fdnd.nl/)
+
+# Testen en Analyseren
+
+Aan uitgebreide test voor mijn visitekaartje was ik niet aan toegekomen 
+alhoewel ik achter kwam dat mijn website op een groter en kleiner scherm nog niet responsive is 
+en de achtergrond niet volledige aanpast aan het scherm en dat dit nog verbeterd zou moeten worden.
+
+
