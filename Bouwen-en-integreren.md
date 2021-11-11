@@ -14,7 +14,7 @@ de live versie : [Visitekaartje Armando](http://armando.student.fdnd.nl/)
 Aan uitgebreide test voor mijn visitekaartje was ik niet aan toegekomen 
 alhoewel ik achter kwam dat mijn website op een groter en kleiner scherm nog niet responsive is 
 en de achtergrond niet volledige aanpast aan het scherm en dat dit nog verbeterd zou moeten worden.
-Ook bij het valideren van html kreeg ik een melding error dat ik een verkeerde waard hebt gebruikt voor het attribuut "width"
+Ook bij het valideren van html kreeg ik een melding error dat ik een verkeerde waard heb gebruikt voor het attribuut "width"
 
 ![Validatie html visitekaartje](https://github.com/aajubitana/fdnd-visitekaartje-autonomous/blob/master/bijlage/validatievisitekaartje.png)
 
